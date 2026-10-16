@@ -1,3 +1,2 @@
-rustdesk/rustdesk-server
-codeberg.org/forgejo/forgejo:15-rootless
-public.ecr.aws/zinclabs/openobserve
+goacme/lego:v4.35.2
+node:22.22.0-bookworm-slim
