@@ -1,1 +1,2 @@
 dokploy/dokploy
+nousresearch/hermes-agent
